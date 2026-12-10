@@ -45,7 +45,7 @@ Ambiente destinado a pruebas funcionales, integración y validación de los camb
 Entorno que replica Producción y recibe únicamente los cambios aprobados por QA para una validación final.
 
 ### 🌐 Productiva
-Entorno utilizado por los usuarios finales. Solo se despliegan cambios previamente validados y aprobados.
+Entorno utilizado por los usuarios finales. Solo se despliegan cambios previamente validados y aprobados.Developer
 ---
 
 
